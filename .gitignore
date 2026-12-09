@@ -1,0 +1,19 @@
+# Build artifacts
+sim/*.vvp
+sim/*.vcd
+*.vcd
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local job data / logs
+jobs/
+/tmp/
+*.log
+
+# Editor / OS
+.DS_Store

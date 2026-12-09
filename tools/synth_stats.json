@@ -1,0 +1,17 @@
+{
+  "available": true,
+  "module": "cursor_overlay",
+  "tool": "yosys",
+  "source": "live-yosys",
+  "latch_count": 0,
+  "ff_bits": 529,
+  "ff_budget": 700,
+  "zero_latches": true,
+  "within_budget": true,
+  "dff_cells_by_type": {
+    "$_SDFFCE_PN0P_": 384,
+    "$_SDFFE_PP0P_": 135,
+    "$_SDFF_PP0_": 10
+  },
+  "latch_cells_by_type": {}
+}

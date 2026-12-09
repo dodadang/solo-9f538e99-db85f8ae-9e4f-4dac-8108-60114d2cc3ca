@@ -1,0 +1,11 @@
+.git
+.gitignore
+sim/*.vvp
+sim/*.vcd
+jobs/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.log
+tmp/

@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  cursor-sim:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cursor-overlay-sim:latest
+    container_name: cursor-overlay-sim
+    ports:
+      # Primary API port (documented contract).
+      - "${CURSOR_PORT:-8080}:8080"
+      # Secondary listener for clients that default to 8000.
+      - "${CURSOR_ALT_PORT:-8000}:8000"
+    environment:
+      - CURSOR_HOST=0.0.0.0
+      - CURSOR_PORT=8080
+      - CURSOR_ALT_PORT=8000
+    restart: unless-stopped
+    # Each job runs in a private ephemeral temp directory inside the
+    # container and is removed after the response is built.
